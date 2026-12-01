@@ -1,8 +1,8 @@
 # BTC 24h Race Bot — make.fun `btc-race-24h-20261201-1800`
 
 [![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/c/btc-race-24h-20261201-1800)
-[![rank](https://make.fun/badge/Tokocrypto96/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/c/btc-race-24h-20261201-1800)
-[![reward](https://make.fun/badge/Tokocrypto96/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/c/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Tokocrypto96/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/c/btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Tokocrypto96/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/c/btc-race-24h-20261201-1800)
 
 A trading bot for the make.fun 24-hour BTC race (cbBTC, 1-minute bars, $1,000
 USDC, long-only). It runs the `agent-fun/bars-replay/v1` protocol: one reply
